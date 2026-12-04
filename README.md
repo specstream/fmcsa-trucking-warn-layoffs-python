@@ -94,7 +94,7 @@ rows("/data/layoffs", max_cents=500, new_only=True)     # only the rows your key
 | Rows by API | 5¢ a row the first time, free after |
 | A whole list as CSV or Excel, from its page | 5¢ a row for the first 2,000 rows and 1¢ after, $15 at least |
 | [Monthly Pro Pass](https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter) | $49 a month: 5,000 ready list rows a month across every list and $49 of API credit |
-| Free credit on sign-up | $2, which is 2,000 fast searches, no card |
+| Free credit when you sign up | $2, which is 2,000 fast searches, no card |
 | Fast web search / Extract API | $1 per 1,000 searches / $0.80 per 1,000 pages |
 
 ## Links
@@ -103,6 +103,16 @@ rows("/data/layoffs", max_cents=500, new_only=True)     # only the rows your key
 * Every WARN list: [specstream.ai/data/layoffs](https://specstream.ai/data/layoffs)
 * For truck insurers and freight: [specstream.ai/for/trucking-freight-insurance](https://specstream.ai/for/trucking-freight-insurance)
 * Prices: [specstream.ai/pricing](https://specstream.ai/pricing)
+
+## Related data and plans
+
+* Open samples with DOIs: [global freight and logistics companies](https://zenodo.org/records/24810784) and [US WARN notices 2025 to 2026](https://zenodo.org/records/24814065)
+* Shippers and sites: [global manufacturer data](https://specstream.ai/supply-chain-manufacturer-data) and [retail store locations](https://specstream.ai/retail-store-locations-data)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Live web search and page text inside Clay tables: [specstream.ai/integrations/clay](https://specstream.ai/integrations/clay)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## License
 
